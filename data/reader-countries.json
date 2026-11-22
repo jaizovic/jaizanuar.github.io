@@ -1,8 +1,20 @@
 {
   "countries": [
     {
+      "code": "US",
+      "name": "United States"
+    },
+    {
       "code": "MY",
       "name": "Malaysia"
+    },
+    {
+      "code": "BR",
+      "name": "Brazil"
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela"
     },
     {
       "code": "BD",
@@ -33,14 +45,6 @@
       "name": "United Kingdom"
     },
     {
-      "code": "BR",
-      "name": "Brazil"
-    },
-    {
-      "code": "US",
-      "name": "United States"
-    },
-    {
       "code": "IT",
       "name": "Italy"
     },
@@ -67,10 +71,6 @@
     {
       "code": "EC",
       "name": "Ecuador"
-    },
-    {
-      "code": "VE",
-      "name": "Venezuela"
     },
     {
       "code": "VN",
