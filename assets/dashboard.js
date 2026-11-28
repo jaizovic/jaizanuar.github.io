@@ -5,6 +5,7 @@
   var counterBase = 'https://' + siteCode + '.goatcounter.com/counter/';
   var articleLimit = 20;
   var articles = [
+    ["Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius.", "2026-11-29", "/articles/moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html"],
     ["If The Cloud Control Plane Is Compromised, The Workloads Are No Longer The Main Problem", "2026-11-28", "/articles/if-the-cloud-control-plane-is-compromised-the-workloads-are-no-longer-the-main-problem.html"],
     ["The Java Vulnerability Is Easy To Name. Finding Every Place Java Runs Is Harder.", "2026-11-21", "/articles/the-java-vulnerability-is-easy-to-name-finding-every-place-java-runs-is-harder.html"],
     ["The AI Agent Was Authorised. The Action Was Not.", "2026-11-14", "/articles/the-ai-agent-was-authorised-the-action-was-not.html"],

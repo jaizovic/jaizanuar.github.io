@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius. | Jaiz Anuar</title>
+  <meta name="description" content="How on-premises, hybrid and cloud architecture change the reach of a compromise, and what that means for trust boundaries, monitoring and recovery." />
+  <link rel="canonical" href="https://jaizanuar.com/articles/moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius." />
+  <meta property="og:description" content="How on-premises, hybrid and cloud architecture change the reach of a compromise, and what that means for trust boundaries, monitoring and recovery." />
+  <meta property="og:url" content="https://jaizanuar.com/articles/moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html" />
+  <meta property="og:image" content="https://jaizanuar.com/assets/images/articles/moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.webp" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="900" />
+  <meta property="og:image:alt" content="Three illustrations show a segmented data centre, a controlled hybrid gateway and cloud resource groups separated by administrative boundaries." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius." />
+  <meta name="twitter:description" content="How on-premises, hybrid and cloud architecture change the reach of a compromise, and what that means for trust boundaries, monitoring and recovery." />
+  <meta name="twitter:image" content="https://jaizanuar.com/assets/images/articles/moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.webp" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius.", "description": "How on-premises, hybrid and cloud architecture change the reach of a compromise, and what that means for trust boundaries, monitoring and recovery.", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "author": {"@type": "Person", "name": "Jaiz Anuar", "url": "https://jaizanuar.com/about/"}, "articleSection": ["Security Architecture", "Operational Resilience", "Cybersecurity"], "keywords": ["Security Architecture", "Operational Resilience", "Cybersecurity"], "inLanguage": "en", "image": {"@type": "ImageObject", "url": "https://jaizanuar.com/assets/images/articles/moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.webp", "width": 1600, "height": 900}, "mainEntityOfPage": "https://jaizanuar.com/articles/moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html"}</script>
+  <link rel="stylesheet" href="../assets/style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0Z9JZPMN9L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0Z9JZPMN9L');
+  </script>
+  <link rel="icon" type="image/png" sizes="50x50" href="/favicon.png" />
+</head>
+<body class="light-page">
+  <header class="page-header">
+    <div class="logo">Jaiz Anuar</div>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="index.html">Articles</a>
+      <a href="../about/">About</a>
+      <a href="../dashboard/">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="reader">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../">Home</a><span aria-hidden="true">›</span><a href="index.html">Articles</a><span aria-hidden="true">›</span><a href="../topics/security-architecture/">Security Architecture</a><span aria-hidden="true">›</span><span aria-current="page">Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius.</span>
+    </nav>
+    <a class="back-link" href="index.html">← Back to Articles</a>
+    <div class="article-meta">29 November 2026 · Security Architecture · Operational Resilience · Cybersecurity · 6 min read</div>
+    <p class="article-byline">Written by <a rel="author" href="../about/">Jaiz Anuar</a></p>
+    <h1>Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius.</h1>
+    <p class="lead">Cloud migration changes where administrative authority sits, how compromise can spread and what an organisation needs to recover safely.</p>
+    <figure class="article-featured-image">
+      <img src="../assets/images/articles/moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.webp" width="1600" height="900" alt="Three illustrations show a segmented data centre, a controlled hybrid gateway and cloud resource groups separated by administrative boundaries." fetchpriority="high" decoding="async" />
+    </figure>
+
+<p>The evolution from on-premises to hybrid cloud and eventually full cloud is often presented as a technology transformation. Organisations expect greater scalability, operational efficiency, flexibility and faster delivery of digital services.</p>
+<p>But from a security architecture perspective, something else is happening.</p>
+<p>Trust relationships are changing. Administrative authority is shifting. Technology dependencies are expanding. The way attackers move through the environment is evolving, and the way organisations detect, contain and recover from an incident must evolve with it.</p>
+<p>Moving to cloud does not eliminate cybersecurity risk. <strong>It redistributes risk across a different architecture.</strong></p>
+<p>The challenge is to ensure that each stage of the transformation makes the organisation more defendable, rather than simply more connected.</p>
+<h2>On-Premises: Containing Compromise Within The Enterprise</h2>
+<p>Traditional on-premises architecture typically relies on corporate networks, physical data centres, directory services, network segmentation and centrally managed infrastructure. The familiar three-tier application model provides separation between presentation, application and database components.</p>
+<p>The architectural weakness often emerges when these systems share too much trust. A compromised workstation may provide access to internal servers. A privileged Active Directory account may have authority across multiple environments. A shared management platform may control production systems, security infrastructure and backups.</p>
+<p>Reducing blast radius in an on-premises environment therefore requires more than perimeter protection. Administrative tiering, micro-segmentation, dedicated privileged identities, isolated management networks and independently protected recovery infrastructure become important design considerations.</p>
+<p>As discussed in <a href="the-strongest-architecture-is-the-one-that-limits-blast-radius.html">The Strongest Architecture Is The One That Limits Blast Radius</a>, the architecture should prevent one compromised system from becoming an enterprise-wide incident.</p>
+<p>For security operations, this means maintaining visibility across east-west network traffic, directory activity, privileged sessions and endpoint behaviour. For the business, it means ensuring that an affected security domain can be isolated without unnecessarily interrupting unrelated services.</p>
+<h2>Hybrid Cloud: Defending The Connections Between Two Worlds</h2>
+<p>Hybrid cloud introduces a different architectural challenge. The organisation must now defend both its existing on-premises environment and its growing cloud ecosystem, including the trust relationships connecting them.</p>
+<p>Identity federation, directory synchronisation, private connectivity, APIs, middleware and shared administrative services create pathways between environments. These connections enable business operations, but they may also allow compromise to travel in either direction.</p>
+<p>A compromised on-premises identity could potentially affect cloud resources. A compromised cloud integration could provide a pathway back into internal systems. The consequences depend on how the trust boundaries and permissions have been designed.</p>
+<p>This is the principle behind <a href="every-trust-relationship-is-an-attack-path.html">Every Trust Relationship Is An Attack Path</a>.</p>
+<p>Hybrid architecture should therefore avoid unrestricted cross-environment connectivity, shared privileged accounts and unnecessary bidirectional trust. Integration services should terminate within controlled security zones, identities should have explicitly defined authority, and each environment should retain the ability to operate or recover with reduced dependency on the other.</p>
+<p>The security operations challenge also becomes more complex. An incident may begin on-premises, move into cloud services and continue through an API or SaaS platform. A SOC that monitors each environment independently may fail to recognise the complete attack chain.</p>
+<p><strong>Hybrid architecture must integrate visibility without unnecessarily integrating trust.</strong></p>
+<h2>Full Cloud: Protecting The Authority That Controls The Environment</h2>
+<p>Moving fully into cloud changes the architecture again. Physical infrastructure becomes less of a direct management responsibility, while cloud identities, management APIs, SaaS platforms, workload permissions and provider dependencies become increasingly important.</p>
+<p>The attack surface shifts towards the systems that control other systems.</p>
+<p>A compromised workload may affect one application, but a compromised cloud administrator, deployment pipeline or management platform could affect hundreds of resources.</p>
+<p>This is the concern discussed in <a href="if-the-cloud-control-plane-is-compromised-the-workloads-are-no-longer-the-main-problem.html">If The Cloud Control Plane Is Compromised, The Workloads Are No Longer The Main Problem</a>.</p>
+<p>Full-cloud architecture should deliberately establish smaller security and administrative domains through separate cloud accounts, subscriptions or projects, narrowly scoped workload identities, just-in-time privileged access and resource-level security policies.</p>
+<p>Centralisation should improve governance without creating unrestricted administrative authority. Critical business services should have appropriate isolation, and recovery should not depend entirely on the identities and control planes used during normal operations.</p>
+<p>For security operations, monitoring must extend beyond endpoints and network traffic into cloud-management APIs, identity activity, configuration changes, container workloads, SaaS platforms and machine-to-machine communication.</p>
+<p>The SOC must understand not only what is happening inside a workload, but also who has the authority to change it.</p>
+<h2>The Architecture Evolves. The Defendability Principles Remain.</h2>
+<p>Rather than establishing three completely different architecture frameworks, I would advocate a common <strong>Future-State Defendable Architecture</strong> with security requirements that evolve according to the deployment environment.</p>
+<div class="article-table-scroll" role="region" aria-label="Security architecture by deployment environment" tabindex="0">
+<table>
+  <thead><tr><th scope="col">Design consideration</th><th scope="col">On-Premises</th><th scope="col">Hybrid Cloud</th><th scope="col">Full Cloud</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Trust boundary</th><td>Network and administrative domains</td><td>Cross-environment trust</td><td>Identity, workload and resource boundaries</td></tr>
+    <tr><th scope="row">Blast-radius reduction</th><td>Segmentation and administrative tiering</td><td>Independent security domains and controlled integration</td><td>Cloud account, workload and control-plane isolation</td></tr>
+    <tr><th scope="row">Security operations</th><td>Endpoint, network and directory visibility</td><td>Correlated cross-environment detection</td><td>Identity, API and control-plane observability</td></tr>
+    <tr><th scope="row">Business continuity</th><td>Infrastructure redundancy</td><td>Cross-environment dependency management</td><td>Service resilience and degraded-mode operation</td></tr>
+    <tr><th scope="row">Cyber recovery</th><td>Protected backups and independent recovery access</td><td>Coordinated but isolated recovery</td><td>Clean environment rebuild and trusted configuration</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Across all three environments, the architectural responsibilities remain consistent: <strong>Trust &amp; Identity, Security &amp; Observability, and Resilience &amp; Recovery.</strong></p>
+<p>The technology implementation changes, but the objective does not.</p>
+<h2>Business Resilience Must Go Beyond Availability</h2>
+<p>An available system is not necessarily a trustworthy system.</p>
+<p>A compromised cloud environment may continue processing transactions. An attacker-controlled identity may continue authenticating successfully. A corrupted database may remain accessible to applications.</p>
+<p>Traditional disaster recovery primarily addresses availability. Cyber recovery must also address the integrity of identities, configurations, applications and data.</p>
+<p>This continues the argument in <a href="the-system-designed-to-recover-you-can-also-become-an-attack-path.html">The System Designed To Recover You Can Also Become An Attack Path</a>.</p>
+<p>Every architecture should therefore answer several business-critical questions.</p>
+<ul>
+  <li>Can a compromised component be isolated without shutting down the entire business?</li>
+  <li>Can critical services continue operating in a degraded mode?</li>
+  <li>How much financial loss, operational disruption and data loss could a single compromise cause?</li>
+  <li>Can recovery proceed independently of compromised identities and management systems?</li>
+  <li>How quickly can the organisation restore a verified, trustworthy business service?</li>
+</ul>
+<p>These questions should influence architecture decisions before migration begins, rather than becoming recovery concerns after an incident.</p>
+<h2>Security Operations Must Evolve With The Architecture</h2>
+<p>One of the risks during cloud transformation is that technology architecture evolves faster than security operations.</p>
+<p>An organisation may migrate applications into cloud environments while its SOC remains heavily dependent on traditional firewall logs, endpoint agents and network-based detection.</p>
+<p>That creates a detection gap.</p>
+<p>As the enterprise moves towards full cloud, security operations must become increasingly identity-aware, API-aware, workload-aware and capable of monitoring administrative activity across distributed services.</p>
+<p>AI-assisted attacks will make response speed even more important. Automated containment, credential revocation, workload isolation and coordinated response should be designed into the architecture rather than relying entirely on manual intervention.</p>
+<p>The effectiveness of security operations should eventually be measured beyond the number of alerts generated. Time to detect, time to contain, business impact, maximum blast radius and time to trusted recovery are more meaningful indicators of architectural effectiveness.</p>
+<h2>Final Thoughts</h2>
+<p>The journey from on-premises to hybrid cloud and eventually full cloud should not be measured solely by how many workloads have been migrated.</p>
+<p>It should also be measured by whether the organisation has become more trustworthy, defendable, containable, resilient and recoverable.</p>
+<p>On-premises architecture must prevent internal compromise from spreading. Hybrid architecture must prevent compromise from crossing organisational and technology boundaries unnecessarily. Full-cloud architecture must prevent concentrated administrative authority from becoming enterprise-wide exposure.</p>
+<p>As I argued in <a href="three-tier-architecture-was-built-for-yesterday-future-architecture-must-be-designed-to-survive.html">Three-Tier Architecture Was Built for Yesterday. Future Architecture Must Be Designed to Survive.</a>, the architecture of tomorrow must do more than enable technology and business capabilities.</p>
+<p>It must anticipate compromise, cushion its impact, minimise business losses and enable rapid recovery into a trusted environment.</p>
+<p>Moving to cloud is a technology transformation.</p>
+<p><strong>Making the organisation more defendable at every stage of that journey is an architecture transformation.</strong></p>
+<p><strong>Question assumptions. Share knowledge. Build trust.</strong></p>
+
+    <aside class="author-card" aria-label="About the author">
+      <h2>Written by Jaiz Anuar</h2>
+      <p>Independent perspectives on cybersecurity, digital trust, governance, architecture, and leadership.</p>
+      <a href="../about/">About Jaiz Anuar →</a>
+    </aside>
+
+    <section class="related-articles" aria-labelledby="relatedArticlesTitle">
+      <h2 id="relatedArticlesTitle">Related articles</h2>
+      <ul>
+        <li><a href="if-the-cloud-control-plane-is-compromised-the-workloads-are-no-longer-the-main-problem.html">If The Cloud Control Plane Is Compromised, The Workloads Are No Longer The Main Problem</a><span>28 November 2026</span></li>
+        <li><a href="cyber-threat-levels-matter-only-if-they-trigger-different-defences.html">Cyber Threat Levels Matter Only If They Trigger Different Defences</a><span>4 November 2026</span></li>
+        <li><a href="the-system-designed-to-recover-you-can-also-become-an-attack-path.html">The System Designed To Recover You Can Also Become An Attack Path</a><span>31 October 2026</span></li>
+        <li><a href="the-php2shell-lesson-is-not-just-patch-faster-know-what-you-are-running.html">The PHP2Shell Lesson Is Not Just Patch Faster. Know What You Are Running.</a><span>27 October 2026</span></li>
+      </ul>
+    </section>
+
+    <section class="article-share" aria-labelledby="shareArticleTitle">
+      <h2 id="shareArticleTitle">Share this article</h2>
+      <p>If this perspective was useful, share it with your network.</p>
+      <div class="share-actions">
+        <a class="share-button share-link share-linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjaizanuar.com%2Farticles%2Fmoving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html" target="_blank" rel="noopener noreferrer" aria-label="Share Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius. on LinkedIn" title="Share on LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><path d="M2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          <span class="visually-hidden">LinkedIn</span>
+        </a>
+        <a class="share-button share-link share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjaizanuar.com%2Farticles%2Fmoving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html" target="_blank" rel="noopener noreferrer" aria-label="Share Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius. on Facebook" title="Share on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3.5l.5-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg>
+          <span class="visually-hidden">Facebook</span>
+        </a>
+        <a class="share-button share-link share-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fjaizanuar.com%2Farticles%2Fmoving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html&amp;text=Moving%20To%20Cloud%20Changes%20The%20Architecture.%20It%20Also%20Changes%20The%20Blast%20Radius." target="_blank" rel="noopener noreferrer" aria-label="Share Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius. on X" title="Share on X">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4L4 20"/></svg>
+          <span class="visually-hidden">X</span>
+        </a>
+        <a class="share-button share-link share-whatsapp" href="https://wa.me/?text=Moving%20To%20Cloud%20Changes%20The%20Architecture.%20It%20Also%20Changes%20The%20Blast%20Radius.%20https%3A%2F%2Fjaizanuar.com%2Farticles%2Fmoving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html" target="_blank" rel="noopener noreferrer" aria-label="Share Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius. on WhatsApp" title="Share on WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.4 9.4 0 0 1-3.8-.9L3 21l1.7-5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 8.2c.4 3.5 2.1 5.2 5.5 5.9l1.3-1.3 2.8 1v2.3c-5.7 1.2-10.9-4-9.7-9.7h2.3l1 2.8-1.3 1.3"/></svg>
+          <span class="visually-hidden">WhatsApp</span>
+        </a>
+        <button class="share-button share-copy" type="button" data-share-url="https://jaizanuar.com/articles/moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html" aria-label="Copy link to Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius." title="Copy article link">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+          <span class="visually-hidden">Copy link</span>
+        </button>
+      </div>
+      <span class="share-status" aria-live="polite"></span>
+    </section>
+  </main>
+
+  <footer>© 2026 Jaiz Anuar. Independent perspectives on cybersecurity and digital trust.</footer>
+  <script src="../assets/share.js"></script>
+  <script data-goatcounter="https://jaizanuar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

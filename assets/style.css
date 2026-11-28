@@ -422,6 +422,39 @@ nav a:hover {
   color: #1e293b;
 }
 
+.reader .article-table-scroll {
+  max-width: 100%;
+  margin: 24px 0;
+  overflow-x: auto;
+}
+
+.reader .article-table-scroll:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.reader .article-table-scroll table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  color: #334155;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.reader .article-table-scroll th,
+.reader .article-table-scroll td {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  text-align: left;
+  vertical-align: top;
+}
+
+.reader .article-table-scroll th {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
 .article-featured-image {
   width: 100%;
   margin: 30px 0 38px;
