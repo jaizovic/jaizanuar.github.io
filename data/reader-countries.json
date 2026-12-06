@@ -1,16 +1,20 @@
 {
   "countries": [
     {
+      "code": "BR",
+      "name": "Brazil"
+    },
+    {
       "code": "MY",
       "name": "Malaysia"
     },
     {
-      "code": "US",
-      "name": "United States"
+      "code": "TH",
+      "name": "Thailand"
     },
     {
-      "code": "BR",
-      "name": "Brazil"
+      "code": "US",
+      "name": "United States"
     },
     {
       "code": "VE",
@@ -23,10 +27,6 @@
     {
       "code": "PH",
       "name": "Philippines"
-    },
-    {
-      "code": "TH",
-      "name": "Thailand"
     },
     {
       "code": "SG",
