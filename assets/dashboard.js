@@ -92,6 +92,7 @@
     ["Behind Every Line of Code: The Human Element of Cybersecurity", "2025-03-19", "/articles/behind-every-line-of-code-human-element-cybersecurity.html"],
     ["A CISO Cannot Lead Every Operating Model the Same Way", "2025-02-18", "/articles/a-ciso-cannot-lead-every-operating-model-the-same-way.html"],
     ["Real Data Breach vs Honeypot Data Breach", "2024-05-23", "/articles/real-data-breach-vs-honeypot-data-breach.html"],
+    ["IIUM Wireless : No. 1 Benchmark for Secure Wireless Depoyment in Malaysia ?", "2008-12-01", "/articles/iium-wireless-no-1-benchmark-for-secure-wireless-depoyment-in-malaysia.html"],
     ["Installing Wireshark", "2008-10-14", "/articles/installing-wireshark.html"],
     ["Global Wireless Broadband will be the next mobile generation for IIUM Community", "2008-09-19", "/articles/global-wireless-broadband-will-be-the-next-mobile-generation-for-iium-community.html"]
   ];

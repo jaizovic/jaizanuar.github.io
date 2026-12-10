@@ -2,6 +2,36 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "iium-wireless-no-1-benchmark-for-secure-wireless-depoyment-in-malaysia",
+      "title": "IIUM Wireless : No. 1 Benchmark for Secure Wireless Depoyment in Malaysia ?",
+      "description": "A December 2008 archive post about IIUM's campus-wide wireless deployment, role-based access and visits from other Malaysian universities.",
+      "lead": "From the IT Matters archive. Republished with the original wording.",
+      "date": "2008-12-01",
+      "display_date": "Dec 1, 2008",
+      "categories": [
+        "Cybersecurity",
+        "Emerging Technology"
+      ],
+      "reading_time": "2 min read",
+      "excerpt": "A 2008 account of IIUM’s wireless network rollout and the lessons it shared with other Malaysian institutions.",
+      "body_html": "<p>Unofficially, IIUM Wireless has become a reference model by other IPTA in Malaysia for campus wide wireless deployment. This rumours has been talked among the system integrators and vendors in Malaysia. FYI, UM has visited us for discussion and sharing experience which are related to wifi deployment. I have mentioned it  in my previous post. Click <a href=\"http://blogs.iium.edu.my/jaiz/2008/08/01/iium-wireless-registration-havoc-authentication-server-overloaded/\">here.</a></p>\n<p>IIUM has deployed a secured wireless infrastructure which is based on role-based identity authentication. IIUM is the first organization deploying this kind of authentication method in Malaysian. Thanks to Dr. Unggul for his experties and concern on wireless security issues in the beginning of design stage of wireless implementation. The facts can be obtained from this link. Click <a href=\"http://www.arubanetworks.com/company/news/release.php?id=111\">here</a>.</p>\n<p>This week, another higher learning institute will visit our campus for a specific discussion related to sharing and exchange experience with IIUM on deploying a secure wireless environment. </p>\n<p>Why IIUM been chosen as a reference site ? Probably we are the first institute deploying in a large scale that connecting a few braches with a central wireless management. We have deployed almost 1000 APs recently with a multiple type of implementation. We have deployed a standard indoor wireless, indoor roaming wireless, indoor MESH wireless (for Jalan Duta and Damansara Campus) and high gain outdoor MESH wireless network. We also deployed master-local and local-local full redundancy. We have introduced inter and intra campus security previllages, where users can go to any IIUM campus without changging their wireless setting.  IIUM have come out a complete wireless policy and guideline. We have shared our experience establishing the wireless policy and network policy with UTHM during their educational visit to our office last month.</p>\n<p>We are very satisfied with our current infrastructure, functionalities and performance. Some of the key features that we have deployed is Role base access control, bandwidth prioritization and an ICSA certified stateful firewall. With these features, ITD are able to adopt several wireless future applications such as voice and video over WIFI.</p>\n<p>We would like to exchange experience and colloboration with other IPTA for future deployment which may related to IP Telephony Deployment, Voice over WiFi, Dual and redundancy Leased Line, backbone using FSO, 10G deployment, in-house broadcasting deployment, campus RFID deployment or etc.</p>\n<p><a href=\"https://jaizanuar.blogspot.com/2008/12/iium-wireless-no-1-benchmark-for-secure.html\">Original Posting</a></p>",
+      "image": {
+        "path": "assets/images/articles/iium-wireless-no-1-benchmark-for-secure-wireless-depoyment-in-malaysia.webp",
+        "alt": "Illustration of a late-2000s wireless access point and students working on a laptop at a generic Malaysian campus.",
+        "visual_concept": "A campus Wi-Fi access point and a late-2000s laptop illustrate the post’s discussion of campus-wide wireless deployment.",
+        "relevance_terms": [
+          "campus wireless",
+          "Wi-Fi",
+          "access point"
+        ],
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "model": "gpt-image",
+        "generated_at": "2026-12-11T06:37:54+08:00"
+      }
+    },
+    {
       "slug": "installing-wireshark",
       "title": "Installing Wireshark",
       "description": "An October 2008 archive post about installing Wireshark and WinPcap after a network security training session.",
