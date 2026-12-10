@@ -2,6 +2,36 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "installing-wireshark",
+      "title": "Installing Wireshark",
+      "description": "An October 2008 archive post about installing Wireshark and WinPcap after a network security training session.",
+      "lead": "From the IT Matters archive. The installation information and links are from 2008.",
+      "date": "2008-10-14",
+      "display_date": "Oct 14, 2008",
+      "categories": [
+        "Security Operations",
+        "Cybersecurity"
+      ],
+      "reading_time": "2 min read",
+      "excerpt": "A 2008 account of getting started with Wireshark and the installer choices used at the time.",
+      "body_html": "<p>During my Aruba SWDI Training in KL, my instructor Mr. Kevin Hamilton has teached us a little bit about network security analyst’s toolkit using Wireshark. Immediately after the training session, I try to find a way where to got this analyzer (<em>freedownload if possible</em>) and how to install it.</p>\n<p>According to the security expert in the University of Notre Dame, Mike Chapple… he said, Installing <a href=\"http://www.wireshark.org/\">Wireshark</a> is a piece of cake. Binary versions can be downloaded for <a href=\"http://prdownloads.sourceforge.net/wireshark/wireshark-setup-1.0.2.exe\">Windows</a> or <a href=\"http://prdownloads.sourceforge.net/wireshark/Wireshark_1.0.2_Intel.dmg\">Macintosh OS X</a>. Wireshark is also available through the standard software distribution systems for most flavors of Unix/Linux, and the <a href=\"http://www.wireshark.org/download.html\">source code</a> is also available for installation on other operating systems.</p>\n<p>The Wireshark development team built the Windows version on top of the WinPcap packet capture library. Those running Windows must install WinPcap if they haven’t already. One word of caution: If you’re running an outdated version of WinPcap, remove it manually through the “Add/Remove Programs” control panel before running the Wireshark installer.</p>\n<p>The installation process uses a familiar wizard-based sequence that only asks two significant questions: whether you want to install WinPcap and whether you want to start the WinPcap Netgroup Packet Filter (NPF) service at startup. Selecting the latter option allows users without administrator privileges to capture packets. If you don’t start this service, only administrators will be able to run Wireshark.</p>\n<p><a href=\"https://jaizanuar.blogspot.com/2008/10/installing-wireshark.html\">Original Posting</a></p>",
+      "image": {
+        "path": "assets/images/articles/installing-wireshark.webp",
+        "alt": "Illustration of a late-2000s laptop displaying a packet list beside an Ethernet cable in a training room.",
+        "visual_concept": "A late-2000s network training desk illustrates the article’s introduction to Wireshark and packet capture.",
+        "relevance_terms": [
+          "Wireshark",
+          "network training",
+          "packet capture"
+        ],
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "model": "gpt-image",
+        "generated_at": "2026-12-11T06:26:56+08:00"
+      }
+    },
+    {
       "slug": "global-wireless-broadband-will-be-the-next-mobile-generation-for-iium-community",
       "title": "Global Wireless Broadband will be the next mobile generation for IIUM Community",
       "description": "A September 2008 article exploring what WiMAX and mobile broadband could mean for the IIUM community.",

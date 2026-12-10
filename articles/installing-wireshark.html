@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Installing Wireshark | Jaiz Anuar</title>
+  <meta name="description" content="An October 2008 archive post about installing Wireshark and WinPcap after a network security training session." />
+  <link rel="canonical" href="https://jaizanuar.com/articles/installing-wireshark.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Installing Wireshark" />
+  <meta property="og:description" content="An October 2008 archive post about installing Wireshark and WinPcap after a network security training session." />
+  <meta property="og:url" content="https://jaizanuar.com/articles/installing-wireshark.html" />
+  <meta property="og:image" content="https://jaizanuar.com/assets/images/articles/installing-wireshark.webp" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="900" />
+  <meta property="og:image:alt" content="Illustration of a late-2000s laptop displaying a packet list beside an Ethernet cable in a training room." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Installing Wireshark" />
+  <meta name="twitter:description" content="An October 2008 archive post about installing Wireshark and WinPcap after a network security training session." />
+  <meta name="twitter:image" content="https://jaizanuar.com/assets/images/articles/installing-wireshark.webp" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Installing Wireshark", "description": "An October 2008 archive post about installing Wireshark and WinPcap after a network security training session.", "datePublished": "2008-10-14", "dateModified": "2008-10-14", "author": {"@type": "Person", "name": "Jaiz Anuar", "url": "https://jaizanuar.com/about/"}, "articleSection": ["Security Operations", "Cybersecurity"], "keywords": ["Security Operations", "Cybersecurity"], "inLanguage": "en", "image": {"@type": "ImageObject", "url": "https://jaizanuar.com/assets/images/articles/installing-wireshark.webp", "width": 1600, "height": 900}, "mainEntityOfPage": "https://jaizanuar.com/articles/installing-wireshark.html"}</script>
+  <link rel="stylesheet" href="../assets/style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0Z9JZPMN9L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0Z9JZPMN9L');
+  </script>
+  <link rel="icon" type="image/png" sizes="50x50" href="/favicon.png" />
+</head>
+<body class="light-page">
+  <header class="page-header">
+    <div class="logo">Jaiz Anuar</div>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="index.html">Articles</a>
+      <a href="../about/">About</a>
+      <a href="../dashboard/">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="reader">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../">Home</a><span aria-hidden="true">›</span><a href="index.html">Articles</a><span aria-hidden="true">›</span><a href="../topics/security-operations/">Security Operations</a><span aria-hidden="true">›</span><span aria-current="page">Installing Wireshark</span>
+    </nav>
+    <a class="back-link" href="index.html">← Back to Articles</a>
+    <div class="article-meta">Oct 14, 2008 · Security Operations · Cybersecurity · 2 min read</div>
+    <p class="article-byline">Written by <a rel="author" href="../about/">Jaiz Anuar</a></p>
+    <h1>Installing Wireshark</h1>
+    <p class="lead">From the IT Matters archive. The installation information and links are from 2008.</p>
+    <figure class="article-featured-image">
+      <img src="../assets/images/articles/installing-wireshark.webp" width="1600" height="900" alt="Illustration of a late-2000s laptop displaying a packet list beside an Ethernet cable in a training room." fetchpriority="high" decoding="async" />
+    </figure>
+
+<p>During my Aruba SWDI Training in KL, my instructor Mr. Kevin Hamilton has teached us a little bit about network security analyst’s toolkit using Wireshark. Immediately after the training session, I try to find a way where to got this analyzer (<em>freedownload if possible</em>) and how to install it.</p>
+<p>According to the security expert in the University of Notre Dame, Mike Chapple… he said, Installing <a href="http://www.wireshark.org/">Wireshark</a> is a piece of cake. Binary versions can be downloaded for <a href="http://prdownloads.sourceforge.net/wireshark/wireshark-setup-1.0.2.exe">Windows</a> or <a href="http://prdownloads.sourceforge.net/wireshark/Wireshark_1.0.2_Intel.dmg">Macintosh OS X</a>. Wireshark is also available through the standard software distribution systems for most flavors of Unix/Linux, and the <a href="http://www.wireshark.org/download.html">source code</a> is also available for installation on other operating systems.</p>
+<p>The Wireshark development team built the Windows version on top of the WinPcap packet capture library. Those running Windows must install WinPcap if they haven’t already. One word of caution: If you’re running an outdated version of WinPcap, remove it manually through the “Add/Remove Programs” control panel before running the Wireshark installer.</p>
+<p>The installation process uses a familiar wizard-based sequence that only asks two significant questions: whether you want to install WinPcap and whether you want to start the WinPcap Netgroup Packet Filter (NPF) service at startup. Selecting the latter option allows users without administrator privileges to capture packets. If you don’t start this service, only administrators will be able to run Wireshark.</p>
+<p><a href="https://jaizanuar.blogspot.com/2008/10/installing-wireshark.html">Original Posting</a></p>
+
+    <aside class="author-card" aria-label="About the author">
+      <h2>Written by Jaiz Anuar</h2>
+      <p>Independent perspectives on cybersecurity, digital trust, governance, architecture, and leadership.</p>
+      <a href="../about/">About Jaiz Anuar →</a>
+    </aside>
+
+    <section class="related-articles" aria-labelledby="relatedArticlesTitle">
+      <h2 id="relatedArticlesTitle">Related articles</h2>
+      <ul>
+        <li><a href="a-cyber-threat-map-shows-activity-it-does-not-show-who-was-hacked.html">A Cyber Threat Map Shows Activity. It Does Not Show Who Was Hacked.</a><span>9 November 2026</span></li>
+        <li><a href="siem-migration-checklist-how-to-avoid-detection-gaps.html">SIEM Migration Checklist: How to Avoid Detection Gaps</a><span>25 July 2026</span></li>
+        <li><a href="a-siem-migration-is-not-just-a-technology-refresh-it-is-a-security-risk-event.html">A SIEM Migration Is Not Just a Technology Refresh. It Is a Security Risk Event.</a><span>23 July 2026</span></li>
+        <li><a href="when-security-tools-become-the-noise.html">When Security Tools Become the Noise</a><span>12 April 2025</span></li>
+      </ul>
+    </section>
+
+    <section class="article-share" aria-labelledby="shareArticleTitle">
+      <h2 id="shareArticleTitle">Share this article</h2>
+      <p>If this perspective was useful, share it with your network.</p>
+      <div class="share-actions">
+        <a class="share-button share-link share-linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjaizanuar.com%2Farticles%2Finstalling-wireshark.html" target="_blank" rel="noopener noreferrer" aria-label="Share Installing Wireshark on LinkedIn" title="Share on LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><path d="M2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          <span class="visually-hidden">LinkedIn</span>
+        </a>
+        <a class="share-button share-link share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjaizanuar.com%2Farticles%2Finstalling-wireshark.html" target="_blank" rel="noopener noreferrer" aria-label="Share Installing Wireshark on Facebook" title="Share on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3.5l.5-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg>
+          <span class="visually-hidden">Facebook</span>
+        </a>
+        <a class="share-button share-link share-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fjaizanuar.com%2Farticles%2Finstalling-wireshark.html&amp;text=Installing%20Wireshark" target="_blank" rel="noopener noreferrer" aria-label="Share Installing Wireshark on X" title="Share on X">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4L4 20"/></svg>
+          <span class="visually-hidden">X</span>
+        </a>
+        <a class="share-button share-link share-whatsapp" href="https://wa.me/?text=Installing%20Wireshark%20https%3A%2F%2Fjaizanuar.com%2Farticles%2Finstalling-wireshark.html" target="_blank" rel="noopener noreferrer" aria-label="Share Installing Wireshark on WhatsApp" title="Share on WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.4 9.4 0 0 1-3.8-.9L3 21l1.7-5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 8.2c.4 3.5 2.1 5.2 5.5 5.9l1.3-1.3 2.8 1v2.3c-5.7 1.2-10.9-4-9.7-9.7h2.3l1 2.8-1.3 1.3"/></svg>
+          <span class="visually-hidden">WhatsApp</span>
+        </a>
+        <button class="share-button share-copy" type="button" data-share-url="https://jaizanuar.com/articles/installing-wireshark.html" aria-label="Copy link to Installing Wireshark" title="Copy article link">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+          <span class="visually-hidden">Copy link</span>
+        </button>
+      </div>
+      <span class="share-status" aria-live="polite"></span>
+    </section>
+  </main>
+
+  <footer>© 2026 Jaiz Anuar. Independent perspectives on cybersecurity and digital trust.</footer>
+  <script src="../assets/share.js"></script>
+  <script data-goatcounter="https://jaizanuar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
