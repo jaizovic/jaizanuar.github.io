@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment | Jaiz Anuar</title>
+  <meta name="description" content="A May 2009 archive post on configuring Ubuntu 8.10 and 9.04 for 802.1x wireless authentication with WPA and TKIP." />
+  <link rel="canonical" href="https://jaizanuar.com/articles/how-to-configure-ubuntu-for-802-1x-wpa-tkip.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment" />
+  <meta property="og:description" content="A May 2009 archive post on configuring Ubuntu 8.10 and 9.04 for 802.1x wireless authentication with WPA and TKIP." />
+  <meta property="og:url" content="https://jaizanuar.com/articles/how-to-configure-ubuntu-for-802-1x-wpa-tkip.html" />
+  <meta property="og:image" content="https://jaizanuar.com/assets/images/articles/how-to-configure-ubuntu-for-802-1x-wpa-tkip.webp" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="900" />
+  <meta property="og:image:alt" content="A late-2000s laptop with an Ubuntu-style desktop beside a wireless access point on a university IT desk." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment" />
+  <meta name="twitter:description" content="A May 2009 archive post on configuring Ubuntu 8.10 and 9.04 for 802.1x wireless authentication with WPA and TKIP." />
+  <meta name="twitter:image" content="https://jaizanuar.com/assets/images/articles/how-to-configure-ubuntu-for-802-1x-wpa-tkip.webp" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment", "description": "A May 2009 archive post on configuring Ubuntu 8.10 and 9.04 for 802.1x wireless authentication with WPA and TKIP.", "datePublished": "2009-05-18", "dateModified": "2009-05-18", "author": {"@type": "Person", "name": "Jaiz Anuar", "url": "https://jaizanuar.com/about/"}, "articleSection": ["Cybersecurity", "Security Architecture"], "keywords": ["Cybersecurity", "Security Architecture"], "inLanguage": "en", "image": {"@type": "ImageObject", "url": "https://jaizanuar.com/assets/images/articles/how-to-configure-ubuntu-for-802-1x-wpa-tkip.webp", "width": 1600, "height": 900}, "mainEntityOfPage": "https://jaizanuar.com/articles/how-to-configure-ubuntu-for-802-1x-wpa-tkip.html"}</script>
+  <link rel="stylesheet" href="../assets/style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0Z9JZPMN9L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0Z9JZPMN9L');
+  </script>
+  <link rel="icon" type="image/png" sizes="50x50" href="/favicon.png" />
+</head>
+<body class="light-page">
+  <header class="page-header">
+    <div class="logo">Jaiz Anuar</div>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="index.html">Articles</a>
+      <a href="../about/">About</a>
+      <a href="../dashboard/">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="reader">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../">Home</a><span aria-hidden="true">›</span><a href="index.html">Articles</a><span aria-hidden="true">›</span><a href="../topics/cybersecurity/">Cybersecurity</a><span aria-hidden="true">›</span><span aria-current="page">How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment</span>
+    </nav>
+    <a class="back-link" href="index.html">← Back to Articles</a>
+    <div class="article-meta">May 18, 2009 · Cybersecurity · Security Architecture · 3 min read</div>
+    <p class="article-byline">Written by <a rel="author" href="../about/">Jaiz Anuar</a></p>
+    <h1>How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment</h1>
+    <p class="lead">From the IT Matters archive. Republished with the original wording. These instructions document a 2009 setup and are not current configuration guidance.</p>
+    <figure class="article-featured-image">
+      <img src="../assets/images/articles/how-to-configure-ubuntu-for-802-1x-wpa-tkip.webp" width="1600" height="900" alt="A late-2000s laptop with an Ubuntu-style desktop beside a wireless access point on a university IT desk." fetchpriority="high" decoding="async" />
+    </figure>
+
+<div class="archive-post-body">
+<span>IIUM wireless environment implement WPA authentication and TKIP encryption. The overall using 802.1x authentication method which deploy protected EAP (PEAP) using EAP token. User database stored in a Radius server by using FreeRadius running on FreeBSD platform.</span><span> </span><span><br>
+</span><br>
+<div><br>
+</div><div>One of my user said, before upgrading his Ubuntu 8.10, he was using Ubuntu Hardy Heron 8.04. The previous Ubuntu is running well. Once he upgrade it to Ubuntu 8.10, he cannot get connected to our secure wireless environment anymore. </div><div><br>
+</div><div>Hmmmmm... while other user with other stardard OS e.g Windows XP, Mac OS and Windows Vista doesn't have any problem, so I suspect, the WPA configuration in Ubuntu 8.10 something need to change drastically. It seems like doesn't works well in a secured wireless environment. </div><div><br>
+</div><div>We have tried and yes, it does not work with IIUM wireless campus. I tried to switch to fedora 10, but the result is still the same. Then we tried to migrate to knoppix, my best linux distro ever, but still not working and become more worst when knoppix cannot detect Intel PRO/Wireless 3945ABG device. We dont want to use ndiswrapper since it finally could corrupt my entire OS. FYI, Suse linux will work smoothly with IIUM wireless.</div><div><br>
+<br>
+When Ubuntu come out with new release, 9.04 and 9.10 alpha, my friend wasexciting because the new relase might help student who really like ( dont know why, yet Ubuntu still look nothing for me) to have a great bonding with Ubuntu, but the result is still disappointing. The main issue is that since the release 8.10 version, Ubuntu has come with standard Network Manager with not support of PEAP/TKIP, the main authentication for IIUM wireless connection. So, the bestsolution for this is to swtich to Wicd, the open source Gnome-independency Network manager.<br>
+<br>
+1. Get the Wicd either direct download by using command terminal sudo apt-getinstall wicd , or just download from Synaptic Package Manager for those who dont want to play around with command terminal.<br>
+<br>
+using command<br>
+<br>
+<i></i><br>
+<i></i><br>
+<i></i><br>
+<i></i><br>
+<i><blockquote>sudo apt -get install wicd</blockquote></i><br>
+<br>
+using synaptic package manager<br>
+<br>
+<br>
+2. Go to <b>etc/wicd/encryption/templates/peap-tkip</b> to customize the setting. Please take note that ubuntu has by default disable the root password. So you cannot just simple open form file browser. You can either open the file using command sudo ect/wicd/…../peap-tkip at terminal or just type on terminal “sudo passwd root” to enable you root password. Please also take not the file is located at the root folder, not home folder.<br>
+<br>
+Change this:</div><div><blockquote><i>name = PEAP with TKIP<br>
+author = Fralaltro<br>
+version = 1<br>
+require identity *Identity password *Password ca_cert *Path_to_CA_Cert<br>
+-----</i></blockquote><blockquote><i>ctrl_interface=/var/run/wpa_supplicant<br>
+network={</i></blockquote><blockquote><i><span style="white-space: pre;">  </span>ssid="$_ESSID"<br>
+<span style="white-space: pre;">  </span>scan_ssid=$_SCAN<br>
+<span style="white-space: pre;">  </span>proto=WPA<br>
+<span style="white-space: pre;">  </span>key_mgmt=WPA-EAP<br>
+<span style="white-space: pre;">  </span>pairwise=TKIP<br>
+<span style="white-space: pre;">  </span>group=TKIP<br>
+<span style="white-space: pre;">  </span>eap=PEAP<br>
+<span style="white-space: pre;">  </span>identity="$_IDENTITY"<br>
+<span style="white-space: pre;">  </span>password="$_PASSWORD"<br>
+<span style="white-space: pre;">  </span>ca_cert="$_CA_CERT"<br>
+<span style="white-space: pre;">  </span>phase1="peaplabel=0"<br>
+<span style="white-space: pre;">  </span>phase2="auth=MSHAPV2"</i></blockquote><blockquote><i>}</i></blockquote><br>
+to become this:<br>
+<br>
+<blockquote><i>name = PEAP with TKIP<br>
+author = Fralaltro<br>
+version = 1<br>
+require identity *Identity password *Password<br>
+-----</i></blockquote><blockquote><i>ctrl_interface=/var/run/wpa_supplicant<br>
+network={</i></blockquote><blockquote><i><span style="white-space: pre;">  </span>ssid="$_ESSID"<br>
+<span style="white-space: pre;">  </span>scan_ssid=$_SCAN<br>
+<span style="white-space: pre;">  </span>proto=WPA<br>
+<span style="white-space: pre;">  </span>key_mgmt=WPA-EAP<br>
+<span style="white-space: pre;">  </span>pairwise=TKIP<br>
+<span style="white-space: pre;">  </span>group=TKIP<br>
+<span style="white-space: pre;">  </span>eap=PEAP<br>
+<span style="white-space: pre;">  </span>identity="$_IDENTITY"<br>
+<span style="white-space: pre;">  </span>password="$_PASSWORD"<br>
+<span style="white-space: pre;">  </span>phase1="peaplabel=0"<br>
+<span style="white-space: pre;">  </span>phase2="auth=EAP Token"</i></blockquote><blockquote><i>}</i></blockquote><br>
+3. After that, go to <b>Application &gt; Internet &gt; Wicd Network Manager</b>. select iium community and click on Advanced Setting. Tick Use Encryption and select PEAP with TKIP.<br>
+<br>
+<br>
+Then, just type your username and password….and thats it and it works…</div>
+<div></div>
+</div>
+<p><a href="https://jaizanuar.blogspot.com/2009/05/how-to-configure-ubuntu-810-904-for.html">Original Posting</a></p>
+
+    <aside class="author-card" aria-label="About the author">
+      <h2>Written by Jaiz Anuar</h2>
+      <p>Independent perspectives on cybersecurity, digital trust, governance, architecture, and leadership.</p>
+      <a href="../about/">About Jaiz Anuar →</a>
+    </aside>
+
+    <section class="related-articles" aria-labelledby="relatedArticlesTitle">
+      <h2 id="relatedArticlesTitle">Related articles</h2>
+      <ul>
+        <li><a href="moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html">Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius.</a><span>29 November 2026</span></li>
+        <li><a href="if-the-cloud-control-plane-is-compromised-the-workloads-are-no-longer-the-main-problem.html">If The Cloud Control Plane Is Compromised, The Workloads Are No Longer The Main Problem</a><span>28 November 2026</span></li>
+        <li><a href="the-java-vulnerability-is-easy-to-name-finding-every-place-java-runs-is-harder.html">The Java Vulnerability Is Easy To Name. Finding Every Place Java Runs Is Harder.</a><span>21 November 2026</span></li>
+        <li><a href="the-ai-model-passed-every-test-it-was-still-compromised.html">The AI Model Passed Every Test. It Was Still Compromised.</a><span>13 November 2026</span></li>
+      </ul>
+    </section>
+
+    <section class="article-share" aria-labelledby="shareArticleTitle">
+      <h2 id="shareArticleTitle">Share this article</h2>
+      <p>If this perspective was useful, share it with your network.</p>
+      <div class="share-actions">
+        <a class="share-button share-link share-linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjaizanuar.com%2Farticles%2Fhow-to-configure-ubuntu-for-802-1x-wpa-tkip.html" target="_blank" rel="noopener noreferrer" aria-label="Share How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment on LinkedIn" title="Share on LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><path d="M2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          <span class="visually-hidden">LinkedIn</span>
+        </a>
+        <a class="share-button share-link share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjaizanuar.com%2Farticles%2Fhow-to-configure-ubuntu-for-802-1x-wpa-tkip.html" target="_blank" rel="noopener noreferrer" aria-label="Share How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment on Facebook" title="Share on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3.5l.5-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg>
+          <span class="visually-hidden">Facebook</span>
+        </a>
+        <a class="share-button share-link share-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fjaizanuar.com%2Farticles%2Fhow-to-configure-ubuntu-for-802-1x-wpa-tkip.html&amp;text=How%20to%20configure%20Ubuntu%208.10%20%2F%209.04%20for%20802.1x%20WPA%20TKIP%20environment" target="_blank" rel="noopener noreferrer" aria-label="Share How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment on X" title="Share on X">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4L4 20"/></svg>
+          <span class="visually-hidden">X</span>
+        </a>
+        <a class="share-button share-link share-whatsapp" href="https://wa.me/?text=How%20to%20configure%20Ubuntu%208.10%20%2F%209.04%20for%20802.1x%20WPA%20TKIP%20environment%20https%3A%2F%2Fjaizanuar.com%2Farticles%2Fhow-to-configure-ubuntu-for-802-1x-wpa-tkip.html" target="_blank" rel="noopener noreferrer" aria-label="Share How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment on WhatsApp" title="Share on WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.4 9.4 0 0 1-3.8-.9L3 21l1.7-5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 8.2c.4 3.5 2.1 5.2 5.5 5.9l1.3-1.3 2.8 1v2.3c-5.7 1.2-10.9-4-9.7-9.7h2.3l1 2.8-1.3 1.3"/></svg>
+          <span class="visually-hidden">WhatsApp</span>
+        </a>
+        <button class="share-button share-copy" type="button" data-share-url="https://jaizanuar.com/articles/how-to-configure-ubuntu-for-802-1x-wpa-tkip.html" aria-label="Copy link to How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment" title="Copy article link">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+          <span class="visually-hidden">Copy link</span>
+        </button>
+      </div>
+      <span class="share-status" aria-live="polite"></span>
+    </section>
+  </main>
+
+  <footer>© 2026 Jaiz Anuar. Independent perspectives on cybersecurity and digital trust.</footer>
+  <script src="../assets/share.js"></script>
+  <script data-goatcounter="https://jaizanuar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
