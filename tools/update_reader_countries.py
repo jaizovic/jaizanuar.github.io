@@ -19,7 +19,9 @@ SITE_CODE = os.environ.get("GOATCOUNTER_SITE_CODE", "jaizanuar")
 API_TOKEN = os.environ.get("GOATCOUNTER_API_TOKEN", "")
 FIRST_COUNT_DATE = dt.date.fromisoformat(os.environ.get("GOATCOUNTER_FIRST_COUNT_DATE", "2026-07-17"))
 OUTPUT_PATH = pathlib.Path("data/reader-countries.json")
-MAX_COUNTRIES = 25
+MAX_COUNTRIES = 50
+HTTP_404_RETRY_DELAYS = (5, 15, 30)
+DAY_REQUEST_DELAY = 0.3  # Stay below GoatCounter's four requests per second.
 
 
 class GoatCounterAPIError(RuntimeError):
@@ -40,11 +42,17 @@ def api_get(path: str, query: Optional[dict[str, object]] = None) -> dict:
         "User-Agent": "jaizanuar.com-country-feed/1.0",
     })
 
-    try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            return json.load(response)
-    except urllib.error.HTTPError as error:
-        raise GoatCounterAPIError(f"{path} returned HTTP {error.code}") from error
+    for delay in (*HTTP_404_RETRY_DELAYS, None):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            status = error.code
+            error.close()
+            if status != 404 or delay is None:
+                raise GoatCounterAPIError(f"{path} returned HTTP {status}") from error
+            print(f"{path} returned HTTP 404; retrying in {delay}s", file=sys.stderr)
+            time.sleep(delay)
 
 
 def day_locations(day: dt.date, now: dt.datetime) -> list[dict[str, str]]:
@@ -82,7 +90,7 @@ def collect_recent_countries(now: dt.datetime) -> list[dict[str, str]]:
                 countries.append(country)
                 if len(countries) == MAX_COUNTRIES:
                     return countries
-        time.sleep(0.12)
+        time.sleep(DAY_REQUEST_DELAY)
         day -= dt.timedelta(days=1)
 
     return countries
