@@ -2,6 +2,36 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "how-to-manage-ap-folder-in-airwave",
+      "title": "How to manage AP Folder in AirWave",
+      "description": "An October 2010 archive post on organising wireless access points by site, building, and LAN room in AirWave.",
+      "lead": "From the IT Matters archive. Republished with the original wording and screenshots.",
+      "date": "2010-10-28",
+      "display_date": "October 28, 2010",
+      "categories": [
+        "Cybersecurity",
+        "Security Architecture"
+      ],
+      "reading_time": "2 min read",
+      "excerpt": "A 2010 walkthrough of grouping wireless access points by location using AirWave folders.",
+      "body_html": "<div class=\"archive-post-body\">\n<div>What is folder management ? Folder in layman term means something that we can represent as location or building or LAN Room where we can group our AP. In my case, I named it based on geographical location and buildings. Currently, I'm managing a nation wide wireless infrastructure. It is important to group all the APs in order to simplify all our works. It helps us to manage the reporting and also identifying which AP is currently down. </div><div><br>\n</div><div>Firstly you need to log on to your Airwave server. After you successfully login to the Airwave Management Platform server, you will see the user interface as below:</div><div><br>\n</div><div><a href=\"../assets/images/articles/how-to-manage-ap-folder-in-airwave/airwave-management-1.png\"><img src=\"../assets/images/articles/how-to-manage-ap-folder-in-airwave/airwave-management-1.png\" alt=\"AirWave interface with the APs/Devices and List tabs selected.\" width=\"567\" height=\"166\" loading=\"lazy\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto;margin-inline:auto;\"></a></div><div><br>\n</div><div></div>Click tab <b>APs/Devices</b> followed by tab <b>List</b>... then after that you scroll down to the bottom of the page. Look at bottom-left corner. It should be similar like the figure below:<br>\n<div><br>\n</div><div><a href=\"../assets/images/articles/how-to-manage-ap-folder-in-airwave/airwave-management-2.png\"><img src=\"../assets/images/articles/how-to-manage-ap-folder-in-airwave/airwave-management-2.png\" alt=\"AirWave folder list showing the Add New Folder link.\" width=\"493\" height=\"283\" loading=\"lazy\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto;margin-inline:auto;\"></a></div><div><br>\n</div><div>Click <b>Add New Folder. </b>Then the page will be re-directed as below:</div><div><br>\n</div><div><a href=\"../assets/images/articles/how-to-manage-ap-folder-in-airwave/airwave-management-3.png\"><img src=\"../assets/images/articles/how-to-manage-ap-folder-in-airwave/airwave-management-3.png\" alt=\"AirWave Add New Folder form with Folder and Parent Folder fields.\" width=\"522\" height=\"233\" loading=\"lazy\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto;margin-inline:auto;\"></a></div><div><br>\n</div><div><br>\n</div><div>As I mention before.. you can write anything for <b>Folder</b> name that represent a building name, location, LAN room etc.  If you click the drop box menu of the <b>Parent Folder</b>, you will find a few options as below:</div><div><br>\n</div><div><a href=\"../assets/images/articles/how-to-manage-ap-folder-in-airwave/airwave-management-4.png\"><img src=\"../assets/images/articles/how-to-manage-ap-folder-in-airwave/airwave-management-4.png\" alt=\"AirWave Add New Folder form with the Parent Folder dropdown open.\" width=\"530\" height=\"297\" loading=\"lazy\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto;margin-inline:auto;\"></a></div><div><br>\n</div><div><b>Top</b> is the default parent folder. You can create your own scheme on how to rearrange the folder. In my case, I rearrange start from Location, Building Name. I will expend the tree with another sub folder named as a LAN Room. You can see the hierarchal structure and it is really manageable. This folder management can help us to set who can have access to manage the remote site and who can monitor the specific location. I will update it on next post. </div><div><br>\n</div><div><b><br>\n</b></div>\n<div></div>\n</div>\n<p><a href=\"https://jaizanuar.blogspot.com/2010/10/how-to-manage-ap-folder-in-airwave.html\">Original Posting</a></p>",
+      "image": {
+        "path": "assets/images/articles/how-to-manage-ap-folder-in-airwave.webp",
+        "alt": "A monitor with a branching folder tree beside a campus floor plan and a wireless access point.",
+        "visual_concept": "A period-style network administrator’s desk showing how wireless access points can be grouped in a folder tree by campus building.",
+        "relevance_terms": [
+          "wireless access point",
+          "folder tree",
+          "campus building"
+        ],
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "model": "gpt-image",
+        "generated_at": "2026-12-24T08:28:44+08:00"
+      }
+    },
+    {
       "slug": "how-to-set-start-time-of-future-user-on-aruba-controller",
       "title": "How to set the start-time of future user on Aruba Controller ?",
       "description": "A July 2010 archive post on setting a future start time and expiry for a local user account on an Aruba Controller.",
