@@ -92,6 +92,7 @@
     ["Behind Every Line of Code: The Human Element of Cybersecurity", "2025-03-19", "/articles/behind-every-line-of-code-human-element-cybersecurity.html"],
     ["A CISO Cannot Lead Every Operating Model the Same Way", "2025-02-18", "/articles/a-ciso-cannot-lead-every-operating-model-the-same-way.html"],
     ["Real Data Breach vs Honeypot Data Breach", "2024-05-23", "/articles/real-data-breach-vs-honeypot-data-breach.html"],
+    ["Photo Gallery of Aruba Airheads Conference 2010, Phuket Thailand", "2010-12-05", "/articles/photo-gallery-of-aruba-airheads-conference-2010-phuket-thailand.html"],
     ["How to manage AP Folder in AirWave", "2010-10-28", "/articles/how-to-manage-ap-folder-in-airwave.html"],
     ["How to set the start-time of future user on Aruba Controller ?", "2010-07-14", "/articles/how-to-set-start-time-of-future-user-on-aruba-controller.html"],
     ["How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment", "2009-05-18", "/articles/how-to-configure-ubuntu-for-802-1x-wpa-tkip.html"],
