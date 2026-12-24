@@ -2,6 +2,36 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "multimedia-grade-over-wireless",
+      "title": "Multimedia-grade over wireless",
+      "description": "A May 2011 archive post on using campus Wi-Fi for on-demand video, IPTV, and voice services.",
+      "lead": "From the IT Matters archive. Republished with the original wording. The video referenced in the text was embedded on Blogger and is not embedded here.",
+      "date": "2011-05-26",
+      "display_date": "May 26, 2011",
+      "categories": [
+        "Cybersecurity",
+        "Security Architecture"
+      ],
+      "reading_time": "2 min read",
+      "excerpt": "A 2011 look at how campus Wi-Fi and local storage could support voice, video, and on-demand learning.",
+      "body_html": "<div class=\"archive-post-body\">\nToday, I got a chance attending a product showcase session with the guy in the video below: Robert Fenstermacher, at Hilton Kuala Lumpur. The event organized by Synergy TechWave.<br>\n<br>\n<br>\n<br>\nI'm quite impress on its solution for making a multimedia over wireless more durable. Actually, we have planned couple of project in the future to improve our educational digital infrastructure. We are looking forward for a in-house IPTV over wifi (multicast), in-house Voice over wifi (VoWifi) and Video over wifi (unicast) solutions.<br>\n<br>\n<br>\n<br>\nProbably, if we are able to provide a VoWifi in our campus, the mobile phone company will loose their margin of profit. Just imagine, if 20,000 student populations now able to communicate (voice call, video call and facetime) among them freely using their own iPhone/Android/Blackberry via campus wifi... then, the sales of prepaid card of Celcom, Maxis, Digi, TuneTalk, U-Mobile might be dropped tremendously right ?<br>\n<br>\nI believe, the future educational trend will be moved to on demand practices which then lead to bandwidth drain at the gateway layer. In Malaysia, the cost of Metro-E services is really, really, really.. expensive. Most of the university can't afford to subscribe 1Gbps, but that's the demand right now. In fact, in average, Malaysian University only got between 64 Mbps - 200 Mbps for their internet access. Imagine.... is it enough if they have 20,000 population on campus ?? Jaring, Telekom, TIMEdotCom .. please give more discount to them....<br>\n<br>\nBandwidth management can't solve everything. Cache technology also can't solve everything. Definitely, the University might need a reliable storage to store the local content and broadcast the media on demand locally. The future trend now moving towards a reliable and secured high speed wifi connection. iPad, iPhone, Tablet, Android users are really demanding on a high speed wireless services to run the application inside it especially facetime.<br>\n<br>\nFenstermacher have shown to us the strength of Aruba multimedia-grade solution which I think can facilitate us to set up a substantial media on demand over wifi platform locally. If the University want to have a state of the art facilities for future mobility campus, they have to invest on storage and wireless infrastructure.\n<div></div>\n</div>\n<p><a href=\"https://jaizanuar.blogspot.com/2011/05/multimedia-grade-over-wireless.html\">Original Posting</a></p>",
+      "image": {
+        "path": "assets/images/articles/multimedia-grade-over-wireless.webp",
+        "alt": "An early-2010s tablet showing a lecture next to a wireless access point in a university classroom.",
+        "visual_concept": "An illustrative university classroom scene showing lecture video on a tablet over campus Wi-Fi.",
+        "relevance_terms": [
+          "campus Wi-Fi",
+          "lecture video",
+          "wireless access point"
+        ],
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "model": "gpt-image",
+        "generated_at": "2026-12-24T10:58:59+08:00"
+      }
+    },
+    {
       "slug": "bluecat-vs-infoblox-2011",
       "title": "BlueCat vs InfoBlox : 2011",
       "description": "A January 2011 archive post on reviewing BlueCat and Infoblox for campus DNS, DHCP, and IP address management.",
