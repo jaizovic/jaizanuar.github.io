@@ -2,6 +2,36 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "how-to-set-start-time-of-future-user-on-aruba-controller",
+      "title": "How to set the start-time of future user on Aruba Controller ?",
+      "description": "A July 2010 archive post on setting a future start time and expiry for a local user account on an Aruba Controller.",
+      "lead": "From the IT Matters archive. Republished with the original wording. The four screenshots from the original post are no longer available.",
+      "date": "2010-07-14",
+      "display_date": "July 14, 2010",
+      "categories": [
+        "Cybersecurity",
+        "Security Architecture"
+      ],
+      "reading_time": "2 min read",
+      "excerpt": "A 2010 guide to setting when a temporary user account starts and expires on an Aruba wireless controller.",
+      "body_html": "<div class=\"archive-post-body\">\n<div>Many wireless administrator looking for a solution on how to set the start-time or specifying the detail such as duration/expiry time for our future user on Aruba Controller. I never come across the solution on Airheads before. Normally, by using GUI based of Aruba controller powered with ArubaOS 3.3.1.22, we can add the user inside the internal database are as follows:</div><div><div></div></div><div>Go to <strong>Configuration</strong> tab, select <strong>Authentication</strong> under security section, and click <strong>Servers</strong> tab. Then click <strong>Internal DB</strong>.</div><blockquote><div><strong>Configuration</strong> &gt; <strong>Authentication</strong> &gt; <strong>Servers</strong> &gt; <strong>Internal DB</strong></div></blockquote><div>After that, there will appear configuration windows as follows:<br>\n</div><div></div><div>Based on this GUI configuration, by default the account that we create will automatically enable and activated immediately after we click <strong>Apply. </strong>We can only the duration of expiry (mins) or set the exact time of account expiry (date and time).</div><div>How to set the account can only be enabled and activated by tomorrow or next week or next month or next year ? It is possible to do that ? YES !</div><div>You cannot configure it by using normal graphical interface (GUI). You have to configure it by using command line. The configuration are as follows:</div><div></div><div>Just simply type [ <strong>local-userdb ?</strong> ] we been given a few options for internal user database. Then try to write the command as follows:</div><blockquote><div>(ARUBA-GMK-1-1) #<strong>local-userdb add username</strong> jaizanuar <strong>password</strong>%tf@#x78 <strong>start-time</strong> 01/01/2015 23:30 <strong>expiry duration</strong> 60</div></blockquote><div><br>\n</div><div>This is how we create the account for <strong>jaizanuar </strong>with a given password of <strong>%tf@#x78</strong>which can only be use on <strong>January 01, 2015 </strong>at<strong> 11:30 pm</strong> for <strong>60</strong> minutes. OR we can also specify the exact expiry time as follows:</div><blockquote><div>(ARUBA-GMK-1-1) #<strong>local-userdb add username</strong> jaizanuar <strong>password</strong> %tf@#x78<strong>start-time</strong> 01/01/2015 23:30 <strong>expiry time</strong> 02/01/2015 18:00</div></blockquote><div><br>\n</div><div>It will expire on <strong>February 01, 2015</strong> at <strong>6:00 pm</strong></div><div><strong><br>\n</strong></div><div></div><div><br>\n</div><div></div>\n<div></div>\n</div>\n<p><a href=\"https://jaizanuar.blogspot.com/2010/07/how-to-set-start-time-of-future-user-on.html\">Original Posting</a></p>",
+      "image": {
+        "path": "assets/images/articles/how-to-set-start-time-of-future-user-on-aruba-controller.webp",
+        "alt": "A rack-mounted wireless controller beside a clock and calendar in a campus network operations room.",
+        "visual_concept": "A period-style editorial image pairing a wireless controller with a clock and calendar to illustrate scheduled account access.",
+        "relevance_terms": [
+          "wireless controller",
+          "scheduled account access",
+          "clock"
+        ],
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "model": "gpt-image",
+        "generated_at": "2026-12-24T08:13:15+08:00"
+      }
+    },
+    {
       "slug": "how-to-configure-ubuntu-for-802-1x-wpa-tkip",
       "title": "How to configure Ubuntu 8.10 / 9.04 for 802.1x WPA TKIP environment",
       "description": "A May 2009 archive post on configuring Ubuntu 8.10 and 9.04 for 802.1x wireless authentication with WPA and TKIP.",
