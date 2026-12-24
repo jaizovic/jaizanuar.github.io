@@ -1,6 +1,10 @@
 {
   "countries": [
     {
+      "code": "MY",
+      "name": "Malaysia"
+    },
+    {
       "code": "US",
       "name": "United States"
     },
@@ -19,10 +23,6 @@
     {
       "code": "VN",
       "name": "Vietnam"
-    },
-    {
-      "code": "MY",
-      "name": "Malaysia"
     },
     {
       "code": "DE",
