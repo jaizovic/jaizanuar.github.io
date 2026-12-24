@@ -2,6 +2,36 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "bluecat-vs-infoblox-2011",
+      "title": "BlueCat vs InfoBlox : 2011",
+      "description": "A January 2011 archive post on reviewing BlueCat and Infoblox for campus DNS, DHCP, and IP address management.",
+      "lead": "From the IT Matters archive. Republished with the original wording. The two original screenshots could not be recovered.",
+      "date": "2011-01-26",
+      "display_date": "January 26, 2011",
+      "categories": [
+        "Cybersecurity",
+        "Security Architecture"
+      ],
+      "reading_time": "1 min read",
+      "excerpt": "First impressions of BlueCat and Infoblox in 2011, as IIUM considered centralising DNS, DHCP, and IP address management.",
+      "body_html": "<div class=\"archive-post-body\">\n<p>Mid of last year, we have seen a total solution of IPAM, DHCP and DNS from Infoblox. The PoC set up by Mr. Chris Wan. Along the PoC, I’m satisfied with all the features introduced by Infoblox. It really suit IIUM future planning on convergence infrastructure. After the director remarks on the early January 2011, IT Division of IIUM will embark on cloud computing, convergence system and ubiquitous network. Definitely, IIUM require structured DNS infrastructure, centralized DHCP and enterprise IP Address Management (IPAM) system.</p><p>Today, we need to see another solution on IPAM, DCHP and DNS. The presentation presented by Rick Choo from BlueCat Networks. Overall presentation shows the strength of BlueCat on IPV6 enrollment. What impress me, a reputable non-microsoft based company (PNC info) is world-widely using BlueCat solutions. To compare between InfoBlox and BlueCat… we need to perform PoC for certain period.</p>\n<div></div>\n</div>\n<p><a href=\"https://jaizanuar.blogspot.com/2011/01/bluecat-vs-infoblox-2011.html\">Original Posting</a></p>",
+      "image": {
+        "path": "assets/images/articles/bluecat-vs-infoblox-2011.webp",
+        "alt": "Two unbranded network appliances on a lab bench with Ethernet cables and a monitor.",
+        "visual_concept": "Editorial illustration of two network appliances under evaluation for campus network management.",
+        "relevance_terms": [
+          "network appliances",
+          "campus network management",
+          "evaluation"
+        ],
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "model": "gpt-image",
+        "generated_at": "2026-12-24T10:53:58+08:00"
+      }
+    },
+    {
       "slug": "photo-gallery-of-aruba-airheads-conference-2010-phuket-thailand",
       "title": "Photo Gallery of Aruba Airheads Conference 2010, Phuket Thailand",
       "description": "An archived photo gallery of the Aruba Airheads Conference held on 1–3 December 2010 in Phuket, Thailand.",
