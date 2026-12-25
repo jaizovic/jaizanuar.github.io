@@ -1,12 +1,12 @@
 {
   "countries": [
     {
-      "code": "MY",
-      "name": "Malaysia"
-    },
-    {
       "code": "US",
       "name": "United States"
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia"
     },
     {
       "code": "BR",
