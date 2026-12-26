@@ -5,6 +5,7 @@
   var counterBase = 'https://' + siteCode + '.goatcounter.com/counter/';
   var articleLimit = 20;
   var articles = [
+    ["The Future SOC Will Fight AI With AI. What Happens When The Tokens Run Out?", "2026-12-26", "/articles/the-future-soc-will-fight-ai-with-ai-what-happens-when-the-tokens-run-out.html"],
     ["The Employee Left. The AI Agent Kept Working.", "2026-12-10", "/articles/the-employee-left-the-ai-agent-kept-working.html"],
     ["Moving To Cloud Changes The Architecture. It Also Changes The Blast Radius.", "2026-11-29", "/articles/moving-to-cloud-changes-the-architecture-it-also-changes-the-blast-radius.html"],
     ["If The Cloud Control Plane Is Compromised, The Workloads Are No Longer The Main Problem", "2026-11-28", "/articles/if-the-cloud-control-plane-is-compromised-the-workloads-are-no-longer-the-main-problem.html"],
