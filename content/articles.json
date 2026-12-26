@@ -2,6 +2,36 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "nat-firewall-setting-for-aruba-wireless-controller",
+      "title": "NAT Firewall Setting for Aruba Wireless Controller",
+      "description": "A June 2011 archive post on NAT pools and the three address translation options on an Aruba wireless controller.",
+      "lead": "From the IT Matters archive. Republished with the original wording and screenshot.",
+      "date": "2011-06-14",
+      "display_date": "June 14, 2011",
+      "categories": [
+        "Cybersecurity",
+        "Security Architecture"
+      ],
+      "reading_time": "1 min read",
+      "excerpt": "A 2011 look at NAT pools, source NAT, destination NAT, and dual NAT on an Aruba wireless controller.",
+      "body_html": "<div class=\"archive-post-body\">\n<div>The setting of Network Address Translation (NAT) in Aruba Wireless controller can be done via rules in a firewall set or an entire VLAN can be NAT’d. The VLAN NAT uses a dynamic (DHCP or PPPoE) public interface as the IP address through a dynamic NAT pool and the use of the dynamic-session-acl. NAT rules in a firewall policy can also use this pool, or a NAT pool to be configured to provide an IP range for the NAT. You can configure a NATpool by navigating the Aruba UI to the </div><div><br>\n</div><div><b>Configuration &gt; Network &gt; IP &gt; NAT Pools.</b></div><div><a href=\"../assets/images/articles/nat-firewall-setting-for-aruba-wireless-controller/aruba-nat-pools.png\"><img src=\"../assets/images/articles/nat-firewall-setting-for-aruba-wireless-controller/aruba-nat-pools.png\" width=\"584\" height=\"291\" alt=\"Aruba Mobility Controller showing Configuration, Network, IP and the NAT Pools tab with the Add button.\" style=\"display:block;max-width:100%;height:auto;margin:1rem auto;\"></a></div><div><b><br>\n</b></div><div><br>\n</div><div>Aruba controller has three NAT options setting which are SRC-NAT, DST-NAT and DUAL-NAT.</div><div><br>\n</div><div><br>\n</div><div>•<b>src-nat</b>: Performs network address translation (NAT) on packets matching the rule. When this option is selected, you need to select a NAT pool. (If this pool is not configured, you configure a NAT pool by navigating to the </div><div><br>\n</div><div><b><span><b>Configuration &gt; Network &gt; IP &gt; NAT Pools.</b></span></b></div><div><br>\n</div><div>•<b>dst-nat</b>: This option redirects traffic to the configured IP address and destination port. An example of this option is to redirect a</div><div>ll HTTP packets to the captive portal port on the Aruba controller as used in the pre-defined policy called “captiveportal”.</div><div><br>\n</div><div>•<b>dual-nat</b>: This option performs both source and destination NAT on packets matching the rule.</div>\n<div></div>\n</div>\n<p><a href=\"https://jaizanuar.blogspot.com/2011/06/nat-firewall-setting-for-aruba-wireless.html\">Original Posting</a></p>",
+      "image": {
+        "path": "assets/images/articles/nat-firewall-setting-for-aruba-wireless-controller.webp",
+        "alt": "A rack-mounted wireless controller with blue patch cables and an orange uplink.",
+        "visual_concept": "A period illustration of a wireless controller with network connections for a post on NAT pools.",
+        "relevance_terms": [
+          "wireless controller",
+          "NAT pools",
+          "network connections"
+        ],
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "model": "gpt-image",
+        "generated_at": "2026-12-26T09:51:15+08:00"
+      }
+    },
+    {
       "slug": "multimedia-grade-over-wireless",
       "title": "Multimedia-grade over wireless",
       "description": "A May 2011 archive post on using campus Wi-Fi for on-demand video, IPTV, and voice services.",

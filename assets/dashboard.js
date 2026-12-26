@@ -92,6 +92,7 @@
     ["Behind Every Line of Code: The Human Element of Cybersecurity", "2025-03-19", "/articles/behind-every-line-of-code-human-element-cybersecurity.html"],
     ["A CISO Cannot Lead Every Operating Model the Same Way", "2025-02-18", "/articles/a-ciso-cannot-lead-every-operating-model-the-same-way.html"],
     ["Real Data Breach vs Honeypot Data Breach", "2024-05-23", "/articles/real-data-breach-vs-honeypot-data-breach.html"],
+    ["NAT Firewall Setting for Aruba Wireless Controller", "2011-06-14", "/articles/nat-firewall-setting-for-aruba-wireless-controller.html"],
     ["Multimedia-grade over wireless", "2011-05-26", "/articles/multimedia-grade-over-wireless.html"],
     ["BlueCat vs InfoBlox : 2011", "2011-01-26", "/articles/bluecat-vs-infoblox-2011.html"],
     ["Photo Gallery of Aruba Airheads Conference 2010, Phuket Thailand", "2010-12-05", "/articles/photo-gallery-of-aruba-airheads-conference-2010-phuket-thailand.html"],
