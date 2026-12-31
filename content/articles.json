@@ -2,6 +2,37 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "a-new-year-a-new-beginning-but-cyber-vigilance-never-resets",
+      "title": "A New Year, A New Beginning, But Cyber Vigilance Never Resets",
+      "description": "A New Year message for 2027 from Jaiz Anuar, with seven everyday habits for protecting our credentials, checking what we share and keeping reliable backups.",
+      "lead": "As we welcome 2027, I would like to wish all my readers, colleagues, friends and fellow cybersecurity professionals a Happy New Year.",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T07:56:02+08:00",
+      "display_date": "1 January 2027",
+      "categories": [
+        "Cybersecurity",
+        "Digital Trust"
+      ],
+      "reading_time": "2 min read",
+      "excerpt": "While we may reset our personal goals and professional ambitions, cyber threats do not reset with the calendar.",
+      "body_html": "<p>A new year brings new opportunities, new aspirations and new technological possibilities. Artificial intelligence, automation and digital innovation will continue to transform how we work, communicate and conduct business. However, as technology evolves, so do the threats that accompany it.</p>\n<p>While we may reset our personal goals and professional ambitions, cyber threats do not reset with the calendar.</p>\n<p>Whether you are a cybersecurity professional, business leader or an everyday technology user, remember these simple principles:</p>\n<ul>\n  <li>Think before you click, even when the message appears to come from someone you trust.</li>\n  <li>Protect your credentials and never approve unexpected authentication requests.</li>\n  <li>Verify information independently before sharing it or acting upon it.</li>\n  <li>Keep your devices, applications and security controls updated.</li>\n  <li>Be mindful of the information you share with AI platforms.</li>\n  <li>Maintain reliable backups and periodically verify that they can be restored.</li>\n  <li>Report suspicious activities early rather than waiting until something goes wrong.</li>\n</ul>\n<p>Cybersecurity is not about living in fear. It is about developing the awareness, judgement and discipline to navigate an increasingly connected world with confidence.</p>\n<p>Let 2027 be a year where we not only embrace technological advancement but also strengthen our collective responsibility towards digital security, privacy and resilience.</p>\n<p>Thank you to everyone who has supported <strong>jaizanuar.com</strong>, read my articles, shared their perspectives and contributed to meaningful cybersecurity conversations throughout the past year.</p>\n<p>May 2027 bring good health, happiness, success and continuous learning to all of us.</p>\n<p><strong>Stay curious. Stay vigilant. Stay secure.</strong></p>\n<p><strong>Happy New Year 2027!</strong></p>\n<p><em>Question assumptions. Share knowledge. Build trust.</em></p>",
+      "image": {
+        "path": "assets/images/articles/a-new-year-a-new-beginning-but-cyber-vigilance-never-resets.webp",
+        "alt": "A laptop and security key on a windowsill overlook Kuala Lumpur at dawn, with a line of light reaching the Petronas Twin Towers.",
+        "visual_concept": "First light over Kuala Lumpur marks the New Year; an unbroken line from a security key across the skyline represents everyday cyber vigilance.",
+        "relevance_terms": [
+          "New Year",
+          "cyber vigilance",
+          "security key"
+        ],
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "model": "gpt-image",
+        "generated_at": "2027-01-01T07:56:02+08:00"
+      }
+    },
+    {
       "slug": "the-future-soc-will-fight-ai-with-ai-what-happens-when-the-tokens-run-out",
       "title": "The Future SOC Will Fight AI With AI. What Happens When The Tokens Run Out?",
       "description": "How can security operations centres keep investigating threats when AI tokens run out? A look at compute budgets, reserved capacity and independent defences.",
